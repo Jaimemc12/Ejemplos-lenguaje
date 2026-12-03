@@ -2,37 +2,39 @@
 
 <?xml-stylesheet href="css/estilohardwareCatalog.css" type="text/css"?>
 
+<!DOCTYPE hardwareCatalog SYSTEM "hardwareCatalog.dtd">
+
 <hardwareCatalog>
 
-    <item id="1">
+    <item id="H1">
         <tipo>Procesador</tipo>
         <marca>Intel</marca>
         <modelo>Core i7</modelo>
         <especificaciones>8-Core, 3.6 GHz</especificaciones>
     </item>
 
-    <item id="2">
+    <item id="H2">
         <tipo>RAM</tipo>
         <marca>Corsair</marca>
         <modelo>Vengeance LPX 16GB</modelo>
         <especificaciones>DDR4, 3200 MHz</especificaciones>
     </item>
 
-    <item id="3">
+    <item id="H3">
         <tipo>Tarjeta Gráfica</tipo>
         <marca>NVIDIA</marca>
         <modelo>GeForce RTX 3080</modelo>
         <especificaciones>10GB GDDR6</especificaciones>
     </item>
 
-    <item id="4">
+    <item id="H4">
         <tipo>Disco Duro</tipo>
         <marca>Western Digital</marca>
         <modelo>WD Blue 1TB</modelo>
         <especificaciones> SATA, 7200 RPM</especificaciones>
     </item>
 
-    <item id="5">
+    <item id="H5">
         <tipo>Placa Base</tipo>
         <marca>ASUS</marca>
         <modelo>ROG Strix Z590-E</modelo>
